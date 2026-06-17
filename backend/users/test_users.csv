@@ -1,0 +1,4 @@
+user_id,email,user_name,mobile_number,user_designation
+john_doe,john@example.com,John Doe,9876543210,STUDENT
+jane_smith,jane@example.com,Jane Smith,9876543211,TEACHER
+admin_user,admin@example.com,Admin User,9876543212,ADMIN

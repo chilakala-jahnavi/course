@@ -1,0 +1,194 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap");
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  font-family: "DM Sans", sans-serif;
+}
+
+.leftPanel {
+  background:
+    linear-gradient(rgba(10,20,40,0.75), rgba(10,20,40,0.75)),
+    url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1400");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brandBox {
+  max-width: 420px;
+  color: white;
+}
+
+.logo {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #1a6b8a, #124e66);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.brandBox h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.brandBox p {
+  color: rgba(255,255,255,0.82);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.rightPanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f7fb;
+  padding: 2rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  border-radius: 18px;
+  padding: 3rem;
+  box-shadow:
+    0 8px 24px rgba(0,0,0,0.08),
+    0 2px 8px rgba(0,0,0,0.04);
+}
+
+.header h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #1a2233;
+}
+
+.header p {
+  color: #6b7a99;
+  margin-bottom: 2rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #3d4f6b;
+}
+
+.field input {
+  height: 52px;
+  border-radius: 10px;
+  border: 1px solid #d8dfeb;
+  background: #f9fbfd;
+  padding: 0 1rem;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.field input:focus {
+  border-color: #1a6b8a;
+  box-shadow: 0 0 0 4px rgba(26,107,138,0.12);
+}
+
+.loginBtn {
+  margin-top: 1rem;
+  height: 54px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1a6b8a, #124e66);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.loginBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(26,107,138,0.25);
+}
+
+.errorBanner {
+  background: #fff1f1;
+  border: 1px solid #ffc9c9;
+  color: #c0392b;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin .7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.registerPrompt {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #6b7a99;
+}
+
+.registerBtn {
+  margin-top: 0.5rem;
+  background: transparent;
+  border: 1px solid #1a6b8a;
+  color: #1a6b8a;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.registerBtn:hover {
+  background: rgba(26,107,138,0.05);
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .leftPanel {
+    display: none;
+  }
+}

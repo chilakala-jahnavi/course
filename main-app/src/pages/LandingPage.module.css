@@ -1,0 +1,304 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&display=swap");
+
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(26,107,138,0.08), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(18,78,102,0.06), transparent 40%),
+    #f4f7fb;
+
+  font-family: "DM Sans", sans-serif;
+  color: #1a2233;
+}
+
+/* ───────────────── NAVBAR ───────────────── */
+
+.navbar {
+  height: 84px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 14px;
+
+  background: linear-gradient(
+    135deg,
+    #1a6b8a,
+    #124e66
+  );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.4rem;
+  font-weight: 800;
+
+  box-shadow:
+    0 8px 20px rgba(26,107,138,0.25);
+}
+
+.brand span {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.loginBtn {
+  height: 46px;
+  padding: 0 1.5rem;
+
+  border-radius: 10px;
+
+  background: white;
+  border: 1px solid #d7dfeb;
+
+  color: #1a2233;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all .2s ease;
+}
+
+.loginBtn:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 8px 18px rgba(0,0,0,0.06);
+
+  border-color: #b7c5d8;
+}
+
+/* ───────────────── HERO ───────────────── */
+
+.hero {
+  min-height: calc(100vh - 84px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 4rem 5%;
+}
+
+.content {
+  max-width: 920px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.6rem 1.1rem;
+
+  border-radius: 999px;
+
+  background: rgba(26,107,138,0.08);
+
+  color: #1a6b8a;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  margin-bottom: 2rem;
+}
+
+.content h1 {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+
+  line-height: 1.05;
+
+  margin: 0;
+
+  font-weight: 800;
+  letter-spacing: -0.04em;
+
+  color: #101826;
+}
+
+.content h1 span {
+  display: block;
+
+  background: linear-gradient(
+    135deg,
+    #1a6b8a,
+    #124e66
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  margin: 2rem auto 0;
+
+  max-width: 760px;
+
+  font-size: 1.15rem;
+  line-height: 1.9;
+
+  color: #5f708f;
+}
+
+/* ───────────────── ACTION BUTTONS ───────────────── */
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 1rem;
+
+  margin-top: 3rem;
+
+  flex-wrap: wrap;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  height: 58px;
+  padding: 0 2rem;
+
+  border-radius: 14px;
+
+  font-weight: 700;
+  font-size: 1rem;
+
+  text-decoration: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all .22s ease;
+}
+
+.primaryBtn {
+  background: linear-gradient(
+    135deg,
+    #1a6b8a,
+    #124e66
+  );
+
+  color: white;
+
+  box-shadow:
+    0 10px 24px rgba(26,107,138,0.28);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 16px 34px rgba(26,107,138,0.35);
+}
+
+.secondaryBtn {
+  background: white;
+
+  color: #1a2233;
+
+  border: 1px solid #d6deea;
+}
+
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 22px rgba(0,0,0,0.06);
+
+  border-color: #b7c5d8;
+}
+
+/* ───────────────── BACKGROUND DECORATION ───────────────── */
+
+.page::before,
+.page::after {
+  content: "";
+
+  position: fixed;
+
+  border-radius: 50%;
+
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+.page::before {
+  width: 420px;
+  height: 420px;
+
+  background: rgba(26,107,138,0.08);
+
+  top: -120px;
+  right: -100px;
+
+  filter: blur(60px);
+}
+
+.page::after {
+  width: 320px;
+  height: 320px;
+
+  background: rgba(18,78,102,0.08);
+
+  bottom: -120px;
+  left: -100px;
+
+  filter: blur(60px);
+}
+
+/* ───────────────── RESPONSIVE ───────────────── */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 0 1.25rem;
+  }
+
+  .hero {
+    padding: 2rem 1.25rem 4rem;
+  }
+
+  .content h1 {
+    font-size: 3rem;
+  }
+
+  .description {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+  }
+}

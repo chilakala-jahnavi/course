@@ -1,0 +1,278 @@
+/* SuperAdminCreate.module.css
+   Design: Refined government/enterprise — dark navy authority with teal precision.
+   Typefaces: DM Sans (body), Space Mono (mono accents)
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
+
+/* ── CSS Variables (page-scoped) ──────────────────────────────────────────── */
+.page {
+  --color-bg: #f0f2f7;
+  --color-card: #ffffff;
+  --color-primary: #1a6b8a;
+  --color-primary-dark: #124e66;
+  --color-primary-glow: rgba(26, 107, 138, 0.15);
+  --color-text: #1a2233;
+  --color-text-muted: #6b7a99;
+  --color-label: #3d4f6b;
+  --color-border: #d4dae6;
+  --color-input-bg: #f8fafc;
+  --color-readonly-bg: #eef1f6;
+  --color-error: #c0392b;
+  --color-success: #16803c;
+  --color-divider: #e8edf5;
+  --color-legend: #1a6b8a;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  min-height: 100vh;
+  background: var(--color-bg);
+  background-image:
+    radial-gradient(ellipse at 20% 30%, rgba(26, 107, 138, 0.07) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(26, 78, 102, 0.05) 0%, transparent 50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  font-family: var(--font-body);
+}
+
+/* ── Card ─────────────────────────────────────────────────────────────────── */
+
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.06),
+    0 8px 32px rgba(26, 78, 102, 0.08);
+  width: 100%;
+  max-width: 680px;
+  padding: 2.5rem 3rem;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 1.75rem 1.25rem;
+  }
+}
+
+/* ── Header ─────────────────────────────────────────────────────────────────  */
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.logoMark {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #1a6b8a, #0f4a63);
+  color: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(26, 107, 138, 0.3);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  margin: 0.125rem 0 0;
+  font-weight: 500;
+}
+
+/* ── Intro ──────────────────────────────────────────────────────────────────  */
+
+.intro {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0 0 1.75rem;
+  line-height: 1.6;
+  padding: 0.875rem 1rem;
+  background: #f0f7fb;
+  border-left: 3px solid var(--color-primary);
+  border-radius: 0 6px 6px 0;
+}
+
+/* ── Alerts / Banners ───────────────────────────────────────────────────────  */
+
+.bannerSuccess,
+.bannerError {
+  padding: 0.875rem 1rem;
+  border-radius: 7px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  animation: slideDown 0.2s ease;
+}
+
+.bannerSuccess {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: var(--color-success);
+}
+
+.bannerError {
+  background: #fff5f5;
+  border: 1px solid #fecaca;
+  color: var(--color-error);
+}
+
+.redirect {
+  font-style: italic;
+  opacity: 0.75;
+}
+
+/* ── Form ───────────────────────────────────────────────────────────────────  */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Fieldsets ──────────────────────────────────────────────────────────────  */
+
+.fieldset {
+  border: 1px solid var(--color-divider);
+  border-radius: 8px;
+  padding: 1.25rem 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+}
+
+.legend {
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-legend);
+  padding: 0 0.375rem;
+  font-family: var(--font-mono);
+}
+
+/* ── Two Column Layout ───────────────────────────────────────────────────────  */
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 540px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Action Buttons ─────────────────────────────────────────────────────────  */
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.cancelBtn {
+  padding: 0.625rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--color-text-muted);
+  background: none;
+  border: 1.5px solid var(--color-border);
+  border-radius: 7px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  letter-spacing: 0.01em;
+}
+
+.cancelBtn:hover:not(:disabled) {
+  border-color: #b0bcd4;
+  color: var(--color-text);
+}
+
+.cancelBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.saveBtn {
+  padding: 0.625rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  font-family: inherit;
+  color: #fff;
+  background: linear-gradient(135deg, #1a6b8a, #124e66);
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: opacity 0.15s, box-shadow 0.15s, transform 0.1s;
+  letter-spacing: 0.03em;
+  min-width: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(26, 107, 138, 0.25);
+}
+
+.saveBtn:hover:not(:disabled) {
+  opacity: 0.92;
+  box-shadow: 0 4px 14px rgba(26, 107, 138, 0.35);
+  transform: translateY(-1px);
+}
+
+.saveBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.saveBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ── Spinner ─────────────────────────────────────────────────────────────────  */
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2.5px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+}
+
+/* ── Animations ─────────────────────────────────────────────────────────────  */
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
